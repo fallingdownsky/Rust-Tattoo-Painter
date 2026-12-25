@@ -1,0 +1,8 @@
+# NumPy 2.5+ requires Python 3.12; 2.4.6 is the last version supporting 3.11.
+flet==1.1.4
+flet-desktop==1.1.4
+pillow==13.0.0
+numpy==2.4.6
+
+# Tests
+pytest==9.2.0
