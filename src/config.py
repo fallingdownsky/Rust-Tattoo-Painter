@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import sys
 from dataclasses import asdict, dataclass, field, fields
 from pathlib import Path
 
@@ -11,8 +12,9 @@ from src.core.palette import DEFAULT_COLORS, RGB
 from src.core.paths import Brush
 from src.core.planner import DEFAULT_STROKE_LIMIT, Rect, Timings
 
-DEFAULT_PATH = Path("config.json")
-TRAINER_PATH = Path("config.trainer.json")
+BASE_DIR = Path(sys.executable).parent if getattr(sys, "frozen", False) else Path()
+DEFAULT_PATH = BASE_DIR / "config.json"
+TRAINER_PATH = BASE_DIR / "config.trainer.json"
 TRAINER_TITLE = "Rust Tattoo Trainer"
 Point = tuple[int, int]
 

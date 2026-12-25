@@ -8,6 +8,8 @@ simulation.png
 *.tmp
 .env
 .vscode/
-
+build/
+dist/
+*.spec
 # Personal AI assistant instructions
 AGENTS.md
